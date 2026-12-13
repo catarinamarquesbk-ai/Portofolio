@@ -1,0 +1,73 @@
+@import url('https://googleapis.com');
+
+.font-1 {
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.font-2 {
+    font-family: "Figtree", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.font-3 {
+    font-family: "Figtree", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+body {
+    background-color: rgb(230, 230, 230);
+    background: linear-gradient(to left, rgb(179, 202, 202), rgb(230, 230, 230));
+}
+
+header {
+    background-color: rgb(179, 202, 202);
+    padding: 25px;
+    text-align: center;
+}
+
+.mini-logo {
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px rgb(135, 151, 151);
+}
+
+header h1 {
+    padding-top: 15px;
+}
+
+main h2,
+main h3 {
+    padding: 20px;
+    text-align: center;
+}
+
+section {
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+.section-background-0 {
+    background: linear-gradient(to bottom, rgba(195, 204, 204, 0.385), rgba(207, 222, 223, 0.5));
+}
+
+.section-background-1 {
+    background: linear-gradient(to bottom, rgba(195, 204, 204, 0.385), rgba(153, 177, 179, 0.5));
+}
+
+.text-about {
+    width: 75%;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 10px;
+}
